@@ -1,0 +1,310 @@
+﻿caso;tarefa;visibilidade;alvo_logica;tipos_alvo
+C001;[4871fc6d];nomeia_o_alvo;não;Nomes e variáveis
+C002;[4871fc6d];sem_pista;sim;Listas e textos
+C003;[4871fc6d];sem_pista;sim;Condição
+C004;[4871fc6d];outra_excecao;sim;Entrada, Repetição
+C005;[4871fc6d];sem_pista;não;Saída
+C006;[4871fc6d];sem_pista;não;Saída
+C007;[4871fc6d];sem_pista;não;Saída
+C008;[c384c0fa];sem_pista;não;Saída
+C009;[c384c0fa];sem_pista;não;Saída
+C010;[c384c0fa];nomeia_o_alvo;não;Nomes e variáveis
+C011;[c384c0fa];sem_pista;não;Saída
+C012;[c384c0fa];sem_pista;sim;Cálculo
+C013;[c384c0fa];sem_pista;não;Saída
+C014;[c384c0fa];outra_excecao;sim;Cálculo
+C015;[c384c0fa];sem_pista;não;Saída
+C016;[c384c0fa];sem_pista;não;Saída
+C017;[b484c0fc];sem_pista;não;Saída
+C018;[b484c0fc];sem_pista;não;Saída
+C019;[b484c0fc];sem_pista;não;Saída
+C020;[b484c0fc];sem_pista;não;Saída
+C021;[b484c0fc];sem_pista;não;Saída
+C022;[b484c0fc];sem_pista;não;Saída
+C023;[b484c0fc];nomeia_o_alvo;não;Nomes e variáveis
+C024;[b484c0fc];sem_pista;não;Saída
+C025;[b484c0fc];sem_pista;não;Saída
+C026;[9184c0fa];nomeia_o_alvo;sim;Condição
+C027;[9184c0fa];sem_pista;não;Saída
+C028;[9184c0fa];nomeia_o_alvo;não;Nomes e variáveis
+C029;[9184c0fa];sem_pista;sim;Cálculo
+C030;[9184c0fe];sem_pista;sim;Condição
+C031;[9184c0fe];outra_excecao;sim;Condição, Entrada
+C032;[9184c0fe];nomeia_o_alvo;não;Nomes e variáveis
+C033;[9184c0fe];outra_excecao;não;Entrada
+C035;[9184c0fe];sem_pista;sim;Condição
+C036;[b484c102];sem_pista;sim;Condição
+C038;[b484c102];sem_pista;sim;Condição
+C039;[b484c102];sem_pista;sim;Condição
+C040;[c384c0ff];sem_pista;não;Saída
+C041;[c384c0ff];sem_pista;sim;Condição
+C042;[c384c0ff];sem_pista;não;Saída
+C043;[c384c0ff];outra_excecao;sim;Cálculo
+C044;[c384c0ff];sem_pista;não;Saída
+C045;[c384c0ff];outra_excecao;sim;Cálculo
+C046;[c384c0ff];sem_pista;não;Saída
+C047;[0fb1342a];outra_excecao;sim;Listas e textos
+C048;[0fb1342a];outra_excecao;não;Entrada
+C051;[2eb1342a];sem_pista;sim;Listas e textos
+C053;[2eb1342a];sem_pista;sim;Repetição
+C054;[2eb1342a];outra_excecao;não;Entrada
+C055;[2eb1342a];sem_pista;não;Saída
+C056;[2eb1342a];outra_excecao;não;Entrada
+C057;[2eb1342a];sem_pista;sim;Repetição
+C058;[185f2a69];outra_excecao;não;Entrada
+C059;[185f2a69];sem_pista;não;Saída
+C060;[185f2a69];sem_pista;sim;Cálculo, Saída
+C061;[185f2a69];sem_pista;não;Saída
+C062;[185f2a69];nomeia_o_alvo;não;Nomes e variáveis
+C063;[185f2a69];sem_pista;não;Nomes e variáveis, Saída
+C064;[185f2a69];sem_pista;não;Saída
+C065;[185f2a69];sem_pista;não;Saída
+C066;[185f2a6a];sem_pista;não;Saída
+C067;[185f2a6a];sem_pista;não;Saída
+C068;[185f2a6a];nomeia_o_alvo;não;Nomes e variáveis
+C069;[185f2a6a];sem_pista;não;Nomes e variáveis
+C070;[1bf698fc];sem_pista;não;Saída
+C071;[1bf698fc];sem_pista;não;Saída
+C072;[1bf698fc];outra_excecao;sim;Cálculo
+C073;[1bf698fc];sem_pista;não;Saída
+C074;[f3f698fc];sem_pista;não;Saída
+C075;[f3f698fc];nomeia_o_alvo;não;Nomes e variáveis
+C076;[f3f698fc];sem_pista;não;Saída
+C077;[f3f698fc];sem_pista;não;Nomes e variáveis, Saída
+C078;[f3f698fc];sem_pista;não;Saída
+C079;[ead93a2b];outra_excecao;não;Entrada
+C080;[ead93a2b];outra_excecao;não;Entrada
+C082;[ead93a2b];outra_excecao;não;Entrada
+C083;[ead93a2b];outra_excecao;não;Entrada
+C084;[ead93a2b];outra_excecao;não;Entrada, Nomes e variáveis
+C085;[ead93a2b];outra_excecao;não;Entrada, Nomes e variáveis
+C086;[ead93a2b];nomeia_o_alvo;não;Nomes e variáveis
+C087;[ead93a2b];sem_pista;não;Saída
+C088;[ead93a2b];nomeia_o_alvo;não;Nomes e variáveis
+C090;[ead93a2b];outra_excecao;não;Entrada
+C091;[ead93a2b];outra_excecao;não;Entrada
+C092;[ead93a2b];outra_excecao;não;Entrada
+C093;[ead93a2b];outra_excecao;não;Entrada
+C094;[ead93a2b];outra_excecao;não;Entrada
+C095;[ead93a2b];outra_excecao;não;Entrada
+C096;[f1d93a2b];outra_excecao;não;Entrada
+C097;[f1d93a2b];nomeia_o_alvo;não;Nomes e variáveis
+C098;[f1d93a2b];sem_pista;sim;Cálculo
+C099;[f1d93a2b];sem_pista;sim;Condição
+C100;[f1d93a2b];sem_pista;sim;Cálculo
+C101;[f1d93a2b];sem_pista;sim;Condição
+C102;[f1d93a2b];sem_pista;sim;Cálculo
+C103;[f1d93a2b];sem_pista;sim;Cálculo
+C104;[f1d93a2b];sem_pista;sim;Condição
+C105;[f1d93a2b];sem_pista;sim;Cálculo
+C106;[f1d93a2b];nomeia_o_alvo;não;Nomes e variáveis
+C107;[f1d93a2b];sem_pista;sim;Condição
+C108;[f1d93a2b];sem_pista;sim;Cálculo
+C109;[f1d93a2b];sem_pista;sim;Condição, Cálculo
+C110;[393628f7];sem_pista;sim;Cálculo
+C112;[393628f7];outra_excecao;não;Entrada
+C113;[393628f7];sem_pista;não;Saída
+C114;[393628f7];sem_pista;não;Saída
+C115;[393628f7];sem_pista;não;Saída
+C116;[393628f7];sem_pista;não;Saída
+C117;[393628f7];outra_excecao;não;Entrada
+C118;[393628f7];nomeia_o_alvo;não;Nomes e variáveis
+C119;[393628f7];sem_pista;não;Saída
+C120;[393628f7];outra_excecao;não;Entrada
+C121;[393628f7];outra_excecao;sim;Cálculo
+C122;[393628f8];outra_excecao;não;Entrada
+C123;[393628f8];outra_excecao;não;Entrada
+C124;[393628f8];outra_excecao;não;Entrada
+C125;[393628f8];sem_pista;não;Saída
+C126;[393628f8];outra_excecao;não;Entrada
+C127;[393628f8];outra_excecao;não;Entrada
+C128;[393628f8];outra_excecao;não;Entrada
+C129;[393628f8];outra_excecao;não;Entrada
+C130;[393628f8];outra_excecao;não;Entrada
+C131;[393628f8];nomeia_o_alvo;não;Nomes e variáveis
+C132;[393628f8];outra_excecao;não;Entrada
+C133;[393628f8];outra_excecao;não;Entrada
+C134;[df3628f6];nomeia_o_alvo;não;Nomes e variáveis
+C135;[df3628f6];nomeia_o_alvo;não;Nomes e variáveis
+C136;[df3628f6];nomeia_o_alvo;não;Nomes e variáveis
+C137;[df3628f6];outra_excecao;não;Entrada
+C138;[df3628f6];sem_pista;sim;Cálculo
+C139;[df3628f6];outra_excecao;não;Entrada
+C140;[d71ff625];sem_pista;não;Saída
+C141;[d71ff625];sem_pista;não;Saída
+C142;[d71ff625];sem_pista;não;Saída
+C143;[d71ff625];sem_pista;sim;Cálculo
+C144;[d71ff625];sem_pista;sim;Cálculo
+C145;[d71ff625];sem_pista;sim;Cálculo
+C146;[d71ff625];sem_pista;não;Saída
+C147;[d71ff625];sem_pista;não;Saída
+C148;[d71ff625];sem_pista;não;Saída
+C149;[d71ff625];sem_pista;não;Saída
+C150;[d71ff625];sem_pista;não;Saída
+C151;[d71ff625];sem_pista;não;Saída
+C152;[d71ff625];sem_pista;sim;Cálculo
+C154;[d71ff625];nomeia_o_alvo;não;Nomes e variáveis
+C155;[d71ff625];sem_pista;não;Saída
+C156;[81266a0f];sem_pista;sim;Cálculo
+C157;[81266a0f];sem_pista;não;Saída
+C158;[81266a0f];sem_pista;sim;Cálculo
+C159;[81266a0f];sem_pista;sim;Cálculo
+C160;[81266a0f];sem_pista;não;Saída
+C161;[81266a0f];sem_pista;sim;Cálculo
+C162;[81266a0f];nomeia_o_alvo;sim;Cálculo
+C163;[59266a0f];sem_pista;não;Saída
+C164;[59266a0f];sem_pista;sim;Cálculo
+C165;[59266a0f];sem_pista;sim;Cálculo
+C166;[59266a0f];nomeia_o_alvo;não;Nomes e variáveis
+C169;[59266a0f];sem_pista;sim;Cálculo
+C170;[59266a0f];sem_pista;sim;Cálculo
+C171;[59266a0f];sem_pista;sim;Cálculo
+C172;[59266a0f];sem_pista;não;Saída
+C173;[39fa9401];sem_pista;não;Saída
+C174;[39fa9401];sem_pista;não;Saída
+C175;[39fa9401];sem_pista;não;Saída
+C176;[39fa9401];sem_pista;não;Saída
+C177;[39fa9401];sem_pista;não;Saída
+C178;[39fa9401];sem_pista;não;Saída
+C179;[39fa9401];sem_pista;não;Saída
+C180;[39fa9401];nomeia_o_alvo;não;Nomes e variáveis
+C181;[453b86c0];nomeia_o_alvo;não;Nomes e variáveis
+C182;[453b86c0];sem_pista;sim;Condição
+C183;[453b86c0];sem_pista;sim;Condição
+C184;[453b86c0];sem_pista;não;Nomes e variáveis
+C185;[453b86c0];sem_pista;não;Saída
+C186;[453b86c0];nomeia_o_alvo;não;Nomes e variáveis
+C187;[453b86c0];sem_pista;não;Saída
+C188;[453b86c0];sem_pista;não;Saída
+C189;[453b86c0];sem_pista;não;Saída
+C190;[453b86c0];sem_pista;não;Saída
+C191;[453b86c0];nomeia_o_alvo;não;Entrada
+C192;[a83b86c0];sem_pista;sim;Condição
+C193;[a83b86c0];sem_pista;não;Saída
+C194;[a83b86c0];sem_pista;não;Saída
+C197;[a83b86c0];sem_pista;não;Saída
+C198;[a83b86c0];sem_pista;não;Saída
+C199;[623b86c0];sem_pista;sim;Condição
+C200;[623b86c0];sem_pista;sim;Condição
+C202;[623b86c0];sem_pista;sim;Condição
+C204;[623b86c0];nomeia_o_alvo;não;Nomes e variáveis
+C205;[623b86c0];sem_pista;sim;Condição
+C207;[623b86c0];sem_pista;sim;Condição
+C208;[623b86c0];sem_pista;sim;Condição
+C209;[f8ddcaa6];sem_pista;não;Saída
+C211;[f8ddcaa6];sem_pista;não;Saída
+C212;[f8ddcaa6];nomeia_o_alvo;não;Nomes e variáveis
+C213;[f8ddcaa6];outra_excecao;não;Nomes e variáveis
+C214;[f8ddcaa6];sem_pista;não;Saída
+C216;[f8ddcaa6];sem_pista;sim;Condição
+C217;[f8ddcaa6];sem_pista;não;Saída
+C218;[7eddcaa6];outra_excecao;não;Entrada
+C219;[7eddcaa6];sem_pista;sim;Condição
+C220;[7eddcaa6];sem_pista;sim;Condição
+C221;[7eddcaa6];sem_pista;sim;Condição
+C222;[7eddcaa6];outra_excecao;não;Entrada
+C223;[7eddcaa6];sem_pista;sim;Condição
+C224;[7eddcaa6];sem_pista;sim;Condição
+C225;[7eddcaa6];sem_pista;sim;Condição
+C226;[7eddcaa6];outra_excecao;não;Entrada
+C227;[f1ddcaa6];sem_pista;sim;Condição
+C228;[f1ddcaa6];sem_pista;sim;Condição
+C229;[f1ddcaa6];sem_pista;não;Saída
+C230;[f1ddcaa6];sem_pista;sim;Condição
+C231;[f1ddcaa6];sem_pista;não;Nomes e variáveis
+C232;[f1ddcaa6];sem_pista;sim;Condição
+C233;[f1ddcaa6];sem_pista;sim;Condição
+C234;[f1ddcaa6];sem_pista;sim;Condição
+C235;[f01dd9c1];nomeia_o_alvo;não;Nomes e variáveis
+C236;[f01dd9c1];nomeia_o_alvo;não;Nomes e variáveis
+C237;[f01dd9c1];sem_pista;não;Saída
+C238;[f01dd9c1];nomeia_o_alvo;não;Nomes e variáveis
+C239;[f01dd9c1];nomeia_o_alvo;não;Nomes e variáveis
+C240;[f01dd9c1];nomeia_o_alvo;não;Nomes e variáveis
+C241;[f01dd9c1];sem_pista;sim;Repetição
+C242;[f01dd9c1];outra_excecao;não;Entrada
+C243;[d81dd9c1];sem_pista;sim;Repetição
+C244;[d81dd9c1];outra_excecao;sim;Condição
+C245;[d81dd9c1];outra_excecao;sim;Condição
+C246;[d81dd9c1];nomeia_o_alvo;não;Nomes e variáveis, Saída
+C247;[d81dd9c1];nomeia_o_alvo;sim;Nomes e variáveis, Repetição, Saída
+C248;[d81dd9c1];nomeia_o_alvo;não;Nomes e variáveis
+C249;[f01dd9c2];outra_excecao;não;Entrada, Nomes e variáveis
+C250;[f01dd9c2];sem_pista;sim;Cálculo
+C251;[f01dd9c2];sem_pista;não;Saída
+C252;[f01dd9c2];outra_excecao;sim;Repetição
+C253;[f01dd9c2];nomeia_o_alvo;não;Nomes e variáveis
+C254;[f01dd9c2];sem_pista;não;Saída
+C255;[f9c28021];sem_pista;sim;Repetição
+C257;[f9c28021];sem_pista;não;Saída
+C258;[f9c28021];nomeia_o_alvo;não;Nomes e variáveis
+C259;[0bc28021];sem_pista;não;Saída
+C260;[0bc28021];sem_pista;sim;Listas e textos
+C261;[0bc28021];sem_pista;não;Saída
+C262;[0bc28021];nomeia_o_alvo;não;Nomes e variáveis
+C263;[0bc28021];nomeia_o_alvo;não;Entrada, Nomes e variáveis
+C264;[0bc28021];sem_pista;sim;Repetição
+C266;[f9c28022];outra_excecao;sim;Condição
+C267;[f9c28022];sem_pista;não;Saída
+C268;[f9c28022];outra_excecao;sim;Repetição
+C270;[f9c28022];outra_excecao;sim;Condição
+C271;[263480d8];sem_pista;não;Saída
+C272;[263480d8];sem_pista;sim;Listas e textos
+C273;[263480d8];nomeia_o_alvo;não;Nomes e variáveis
+C274;[263480d8];nomeia_o_alvo;não;Nomes e variáveis
+C275;[263480d8];outra_excecao;sim;Listas e textos
+C277;[263480d8];nomeia_o_alvo;não;Nomes e variáveis
+C279;[263480d9];sem_pista;sim;Condição
+C280;[263480d9];nomeia_o_alvo;não;Nomes e variáveis
+C281;[263480d9];outra_excecao;não;Entrada
+C282;[263480d9];outra_excecao;não;Entrada
+C285;[263480da];sem_pista;sim;Condição
+C286;[263480da];sem_pista;sim;Condição
+C287;[263480db];sem_pista;não;Saída
+C288;[263480db];sem_pista;não;Saída
+C289;[263480db];nomeia_o_alvo;sim;Listas e textos
+C290;[263480db];nomeia_o_alvo;não;Nomes e variáveis
+C291;[263480db];outra_excecao;sim;Listas e textos
+C292;[263480db];outra_excecao;sim;Entrada, Listas e textos, Saída
+C293;[263480db];sem_pista;não;Saída
+C294;[263480db];sem_pista;não;Saída
+C295;[263480db];outra_excecao;sim;Entrada, Listas e textos
+C296;[455dc855];nomeia_o_alvo;não;Nomes e variáveis
+C298;[455dc855];nomeia_o_alvo;não;Nomes e variáveis
+C299;[455dc855];sem_pista;não;Saída
+C300;[455dc855];sem_pista;sim;Cálculo
+C301;[455dc855];sem_pista;não;Saída
+C303;[25b5ce31];sem_pista;não;Saída
+C304;[25b5ce31];nomeia_o_alvo;não;Nomes e variáveis
+C305;[25b5ce31];outra_excecao;sim;Funções
+C306;[25b5ce31];sem_pista;sim;Cálculo
+C307;[c4b5ce30];outra_excecao;não;Entrada
+C308;[c4b5ce30];outra_excecao;não;Entrada
+C309;[c4b5ce30];outra_excecao;não;Entrada
+C310;[c4b5ce30];outra_excecao;não;Entrada
+C311;[c4b5ce30];outra_excecao;não;Entrada
+C312;[c4b5ce30];outra_excecao;não;Entrada
+C314;[c4b5ce30];sem_pista;sim;Condição
+C315;[c4b5ce30];outra_excecao;não;Entrada
+C316;[c4b5ce30];outra_excecao;não;Entrada
+C317;[c4b5ce30];outra_excecao;não;Entrada
+C318;[c4b5ce30];outra_excecao;não;Entrada
+C319;[c4b5ce30];outra_excecao;não;Entrada
+C320;[c4b5ce30];outra_excecao;não;Entrada
+C321;[c4b5ce30];outra_excecao;não;Entrada
+C322;[c4b5ce30];outra_excecao;não;Entrada
+C323;[c4b5ce30];outra_excecao;não;Entrada
+C324;[c4b5ce30];outra_excecao;não;Entrada
+C325;[0fb5ce30];sem_pista;não;Saída
+C326;[0fb5ce30];outra_excecao;não;Saída
+C327;[0fb5ce30];nomeia_o_alvo;não;Nomes e variáveis
+C330;[fbb5ce31];sem_pista;não;Saída
+C332;[fbb5ce31];sem_pista;não;Saída
+C335;[fbb5ce32];sem_pista;não;Saída
+C336;[fbb5ce32];sem_pista;não;Saída
+C338;[fbb5ce32];sem_pista;não;Saída
+C339;[ab749656];nomeia_o_alvo;não;Nomes e variáveis
+C340;[ab749656];sem_pista;sim;Condição
+C341;[ab749656];nomeia_o_alvo;sim;Nomes e variáveis, Repetição
+C342;[ab749656];sem_pista;não;Saída
+C343;[ab749656];outra_excecao;sim;Repetição
