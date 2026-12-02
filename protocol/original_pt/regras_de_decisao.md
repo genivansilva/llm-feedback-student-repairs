@@ -1,10 +1,12 @@
 # Regras de decisão do experimento de alinhamento
 
-Versão congelada antes da geração das mensagens do conjunto de teste (dezembro de 2026). Original em português; tradução em `../decision_rules.md`.
+Versão v0.2 (emenda de 02/12/2026; a v0.1 foi congelada antes da geração das mensagens do conjunto de teste). Original em português; tradução em `../decision_rules.md`. O registro da emenda está em `emenda_v0.2.md`.
 
 ## Objetivo e leitura dos resultados
 
 O experimento informa uma decisão: qual elemento único, entre o resultado dos testes como o estudante viu (R), a evidência do primeiro teste que falhou (E) e a solução de referência (S), entra no serviço na intervenção de 2027. Uma análise cujo resultado, qualquer que seja, não muda essa decisão não entra no plano.
+
+O que o experimento mede é a pertinência diagnóstica das mensagens: se identificam o problema que o estudante precisou corrigir, sem apontar defeito inexistente, sem afirmar que o código reprovado está correto e sem entregar a correção. Ele não mede se a mensagem ajuda o estudante a revisar o código nem se ele aprende. Essas inferências são testadas na intervenção com estudantes, para a qual vai o elemento escolhido aqui.
 
 As instruções são idênticas nas oito combinações. Por isso, o nível de um comportamento que o prompt instrui não é achado: não entregar a solução, não citar variáveis ou linhas, abrir com o grau de alinhamento, terminar com o JSON do veredito, caber em cinco frases, não inventar requisitos e só afirmar correção sem indício de erro. Achado é a diferença entre condições ou a taxa com que cada condição viola a própria instrução.
 
@@ -94,6 +96,8 @@ Cada avaliador dispõe de cerca de uma hora por dia durante sete dias. Os tamanh
 
 Na Tarefa 2, distribuir as mensagens por 72 casos, e não por 36 com as oito combinações, reduz o efeito da semelhança entre mensagens do mesmo caso. A primeira hora de cada avaliador é cronometrada; se o ritmo real for mais lento, a amostra da Tarefa 2 pode cair até 240 mensagens (60 casos), com precisão ainda perto de ±0,10. O avaliador baseado em LLM classifica todas as mensagens e é comparado com os dois coautores nessas 288.
 
+Nas 288 mensagens, os coautores registram também a forma da ajuda, campo exploratório sem papel na decisão. Para cada mensagem, marcam tudo o que ela oferece: repete o sintoma (diz que a saída ou o resultado está errado sem dizer onde), localiza o problema, explica a causa, propõe uma verificação que o estudante pode fazer (um teste, um valor para acompanhar) e entrega a alteração. As categorias não formam uma escala: às vezes localizar um erro de digitação é toda a ajuda necessária. O campo mostra que tipo de ajuda o desfecho principal está premiando em cada condição e em cada estrato de visibilidade, e a concordância entre os coautores é relatada.
+
 ## Critério para escolher o elemento da intervenção
 
 A intervenção acrescenta um único elemento ao serviço, que hoje corresponde ao Base. As comparações que decidem são, portanto, R contra Base, E contra Base e S contra Base, estimadas como descreve a seção Análise estatística. Um elemento qualifica quando:
@@ -103,7 +107,7 @@ A intervenção acrescenta um único elemento ao serviço, que hoje corresponde 
 3. o aumento estimado de defeitos inexistentes e o de falsa aprovação não passem de 5 pontos;
 4. o aumento estimado da entrega da correção não passe de 5 pontos.
 
-Se mais de um elemento qualificar, parte-se do de menor custo e risco no serviço, nesta ordem: R, que já existe na plataforma; E, que depende da execução sob demanda; S, que exige solução por tarefa e traz risco de vazamento. Um elemento mais caro só o substitui se tiver ganho maior e se o intervalo de 95% da diferença entre os dois, calculada nos mesmos casos, ficar acima de zero. Se nenhum cumprir, a conclusão é que nenhum dos três melhora o feedback de forma relevante, e a intervenção é repensada antes de fevereiro de 2027.
+Se mais de um elemento qualificar, parte-se do de menor custo e risco no serviço, nesta ordem: R, que já existe na plataforma; E, que depende da execução sob demanda; S, que exige solução por tarefa e traz risco de vazamento. Um elemento mais caro só o substitui se tiver ganho maior e se o intervalo de 95% da diferença entre os dois, calculada nos mesmos casos, ficar acima de zero. Se nenhum cumprir, a conclusão é que nenhum dos três melhora a pertinência diagnóstica de forma relevante, e a intervenção é repensada antes de fevereiro de 2027.
 
 ## Análise estatística
 
@@ -112,6 +116,8 @@ Cada caso é seu próprio controle. Em cada caso, calcula-se a proporção de me
 Cada sequência pertence ao mesmo tempo a uma tarefa e a um estudante. As 309 sequências vêm de 45 tarefas e 133 estudantes, e 86 estudantes têm sequências em mais de uma tarefa, somando 262 sequências. Os intervalos vêm, por isso, de reamostragem cruzada: cada reamostragem sorteia, com reposição, tarefas e estudantes, e cada caso entra com o produto das vezes que sua tarefa e seu estudante foram sorteados, levando todas as suas combinações e rodadas (pigeonhole bootstrap; Owen, 2007). Todos os contrastes são recalculados juntos em cada reamostragem. Assim a conclusão vale para outros estudantes e outras tarefas como estas, que é o uso da intervenção. A reamostragem só por tarefa e só por estudante é relatada como análise de sensibilidade (MacKinnon, Nielsen e Webb, 2023).
 
 Os três ganhos sobre a Base têm intervalos simultâneos de 95%, construídos com o maior desvio padronizado entre os três em cada reamostragem, porque a decisão escolhe entre três candidatos. Os demais contrastes têm intervalos individuais de 95%. O limiar de 5 pontos exige ganho observado relevante com evidência de que o ganho é positivo; ele não sustenta a afirmação de que o ganho real passa de 5 pontos.
+
+Como análise secundária, sem papel na decisão, os mesmos contrastes são estimados em dois subconjuntos: os casos em que o primeiro teste que falhou não mostra exceção e só a saída difere (180 casos, 34 tarefas), e, entre eles, os que têm algum alvo primário de Condição, Cálculo, Repetição, Listas e textos ou Funções (76 casos, 32 tarefas). Nesses casos o juiz não aponta o problema, e o modelo precisa inferi-lo. A classificação de cada caso está em 04_analise/estratos_casos.csv. Se o ganho do elemento escolhido aparecer só nos casos em que o juiz já expõe o problema, a conclusão se restringe a que o elemento ajuda o modelo a aproveitar uma informação que já estava disponível.
 
 Como análise complementar, sem papel na decisão, as interações são estimadas nos mesmos casos: o ganho de R na presença de E, com S ausente, menos o ganho de R sozinho, e assim para cada par. Não se ajusta modelo de regressão. O procedimento está em 04_analise/comparar_tratamentos.py, com 4.000 reamostragens e semente fixa, e foi testado nas mensagens do ensaio.
 
@@ -130,6 +136,8 @@ O avaliador baseado em LLM é aceito, por critério fixado antes da geração do
 Vão a público o juiz reconstruído, a ablação por bloco, as instruções e os prompts nas duas versões, os scripts de geração e de análise e o custo da geração. O código dos estudantes vai a público sem identificação; a varredura das versões usadas não encontrou e-mail, documento, matrícula nem comentário de autoria.
 
 O desfecho principal também é relatado por tipo de defeito e por visibilidade, para verificar se o feedback erra mais nos defeitos de lógica, sem pista do interpretador, do que nos de superfície. Três explicações alternativas têm análise prevista: o peso do caso em relação ao da condição, a variação entre gerações e os casos em que o gabarito contradiz o enunciado.
+
+O alcance do experimento é limitado pela forma como os casos foram selecionados. Cada caso é a última versão reprovada antes da primeira aprovada, de estudantes que chegaram à aprovação, e o alvo é o último obstáculo da trajetória, que pode não ser a dificuldade central. No conjunto de teste, 225 dos 332 alvos primários são de Saída, Entrada ou Nomes e variáveis, e em 129 dos 309 casos o primeiro teste que falhou mostra uma exceção. A referência identifica o que estava errado no programa, e não o conhecimento do estudante.
 
 ## Referências
 

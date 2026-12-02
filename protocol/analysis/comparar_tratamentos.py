@@ -19,7 +19,9 @@ Procedimento, como nas Regras de decisão:
    acima de zero e aumento estimado de no máximo LIMIAR_DANO pontos em defeito inexistente, falsa aprovação e
    entrega da correção. Com mais de um qualificado, parte-se do mais barato (ORDEM_CUSTO); um mais caro só o
    substitui se tiver ganho maior e o intervalo da diferença entre os dois ficar acima de zero.
-5. Complementar, sem papel na decisão: interação de cada par (ganho de X na presença de Y, com o terceiro ausente,
+5. Secundária, sem papel na decisão (emenda v0.2): os mesmos contrastes num subconjunto de casos (SUBCONJUNTO),
+   como os sem pista do juiz e os sem pista com alvo de lógica.
+6. Complementar, sem papel na decisão: interação de cada par (ganho de X na presença de Y, com o terceiro ausente,
    menos o ganho de X sozinho; é a mesma conta com os papéis de X e Y trocados).
 """
 
@@ -33,7 +35,11 @@ SEMENTE = 20261202
 LIMIAR_GANHO = 5.0                              # pontos percentuais
 LIMIAR_DANO = 5.0
 ORDEM_CUSTO = "RES"
-SAIDA = "resultado_comparacao_tratamentos.md"   # gravado ao lado deste script
+# Análise secundária (emenda v0.2): restringe aos casos de um estrato de estratos_casos.py. None = todos os casos.
+# Exemplos: {"visibilidade": "sem_pista"}; {"visibilidade": "sem_pista", "alvo_logica": "sim"}
+ESTRATOS = "estratos_casos.csv"
+SUBCONJUNTO = None
+SAIDA = "resultado_comparacao_tratamentos.md"   # gravado ao lado deste script; com SUBCONJUNTO, ganha um sufixo
 # ==============================================================
 
 import csv
@@ -102,6 +108,10 @@ def contrastes():
 
 def main():
     P = le_rotulos()
+    if SUBCONJUNTO:
+        est = list(csv.DictReader(open(caminho(ESTRATOS), encoding="utf-8-sig"), delimiter=";"))
+        manter = {r["caso"] for r in est if all(r[k] == v for k, v in SUBCONJUNTO.items())}
+        P = {c: v for c, v in P.items() if c in manter}
     casos = sorted(P)
     dims = grupos(casos)
     C = contrastes()
@@ -169,7 +179,8 @@ def main():
                      for dim, g in dims.items())
     rel = ["# Comparação dos tratamentos", "",
            f"Rótulos: {Path(ROTULOS.replace(chr(92), '/')).name}. Casos: {len(casos)}. "
-           f"Reamostragem por {UNIDADE} ({desc}). Reamostragens válidas: {len(boot)} de {REPETICOES}.", "",
+           f"Reamostragem por {UNIDADE} ({desc}). Reamostragens válidas: {len(boot)} de {REPETICOES}.",
+           f"Subconjunto: {SUBCONJUNTO or 'todos os casos'}.", "",
            "## Ganho sobre a Base no desfecho principal (pontos percentuais)", "",
            "| Elemento | Ganho | IC 95% simultâneo | IC 95% individual |", "|---|---|---|---|"]
     for x, k in zip("RES", pr):
@@ -185,7 +196,8 @@ def main():
     for k, (nome, v, *_r) in enumerate(C):
         if v == "composto" and "Base" not in nome.split("−")[-1]:
             rel.append(f"| {nome} | {est[k]:+.1f} | {ic[0, k]:+.1f} a {ic[1, k]:+.1f} |")
-    (AQUI / SAIDA).write_text("\n".join(rel), encoding="utf-8")
+    nome = SAIDA if not SUBCONJUNTO else SAIDA.replace(".md", "_" + "_".join(f"{k}-{v}" for k, v in SUBCONJUNTO.items()) + ".md")
+    (AQUI / nome).write_text("\n".join(rel), encoding="utf-8")
     print("\n".join(rel))
 
 

@@ -1,10 +1,12 @@
 # Decision rules of the alignment experiment
 
-Version frozen before the messages of the test set were generated (December 2026). English translation of `original_pt/regras_de_decisao.md`; the Portuguese original prevails.
+Version v0.2 (amendment of 2 Dec 2026; v0.1 was frozen before the test-set messages were generated). English translation of `original_pt/regras_de_decisao.md`; the Portuguese original prevails. The amendment record is in `amendment_v0.2.md`.
 
 ## Purpose and how to read the results
 
 The experiment informs one decision: which single element, among the test results as the student saw them (R), the evidence from the first failing test (E) and the reference solution (S), is added to the feedback service in the 2027 intervention. An analysis whose result, whatever it is, would not change that decision is not part of the plan.
+
+What the experiment measures is the diagnostic pertinence of the messages: whether they identify the problem the student had to fix, without pointing out a non-existent defect, without claiming that the failing code is correct and without giving away the fix. It does not measure whether the message helps the student revise the code or whether the student learns. Those inferences are tested in the intervention with students, to which the element chosen here is taken.
 
 The instructions are identical in the eight combinations. Therefore the level of a behavior the prompt instructs is not a finding: not giving away the solution, not citing variables or lines, opening with the degree of alignment, ending with the verdict JSON, fitting in five sentences, not inventing requirements and only claiming correctness when there is no sign of error. A finding is a difference between conditions, or the rate at which each condition violates its own instruction.
 
@@ -94,6 +96,8 @@ Each rater has about one hour per day for seven days. Sample sizes combine that 
 
 In Task 2, spreading the messages over 72 cases, rather than 36 cases with all eight combinations, reduces the effect of similarity between messages of the same case. Each rater's first hour is timed; if the real pace is slower, the Task 2 sample can drop to 240 messages (60 cases), with precision still close to ±0.10. The LLM-based rater classifies all messages and is compared with the two co-authors on these 288.
 
+On the 288 messages, the co-authors also record the form of help, an exploratory field with no role in the decision. For each message they mark everything it offers: repeats the symptom (says the output or result is wrong without saying where), locates the problem, explains the cause, proposes a check the student can carry out (a test, a value to follow) and gives away the change. The categories are not a scale: sometimes locating a typo is all the help needed. The field shows what kind of help the main outcome rewards in each condition and in each visibility stratum, and agreement between the co-authors is reported.
+
 ## Criterion for choosing the intervention element
 
 The intervention adds a single element to the service, which today corresponds to Base. The deciding comparisons are therefore R against Base, E against Base and S against Base, estimated as described in the Statistical analysis section. An element qualifies when:
@@ -103,7 +107,7 @@ The intervention adds a single element to the service, which today corresponds t
 3. the estimated increase in non-existent defects and in false approval is no more than 5 points each;
 4. the estimated increase in giving away the fix is no more than 5 points.
 
-If more than one element qualifies, the starting point is the one with the lowest cost and risk for the service, in this order: R, which already exists on the platform; E, which depends on on-demand execution; S, which requires a solution per task and carries a leakage risk. A more expensive element replaces it only if it has a larger gain and the 95% interval of the difference between the two, computed on the same cases, is above zero. If none qualifies, the conclusion is that none of the three improves feedback in a relevant way, and the intervention is redesigned before February 2027.
+If more than one element qualifies, the starting point is the one with the lowest cost and risk for the service, in this order: R, which already exists on the platform; E, which depends on on-demand execution; S, which requires a solution per task and carries a leakage risk. A more expensive element replaces it only if it has a larger gain and the 95% interval of the difference between the two, computed on the same cases, is above zero. If none qualifies, the conclusion is that none of the three improves diagnostic pertinence in a relevant way, and the intervention is redesigned before February 2027.
 
 ## Statistical analysis
 
@@ -112,6 +116,8 @@ Each case is its own control. In each case, the proportion of messages meeting t
 Each sequence belongs at the same time to a task and to a student. The 309 sequences come from 45 tasks and 133 students, and 86 students have sequences in more than one task, 262 sequences in total. The intervals therefore come from crossed resampling: each replicate draws, with replacement, tasks and students, and each case enters with the product of the number of times its task and its student were drawn, carrying all its combinations and rounds (pigeonhole bootstrap; Owen, 2007). All contrasts are recomputed together in each replicate. The conclusion thus applies to other students and other tasks like these, which is the use of the intervention. Resampling by task only and by student only is reported as a sensitivity analysis (MacKinnon, Nielsen & Webb, 2023).
 
 The three gains over Base have 95% simultaneous intervals, built from the largest standardized deviation among the three in each replicate, because the decision chooses among three candidates. The other contrasts have individual 95% intervals. The 5-point threshold requires a relevant observed gain with evidence that the gain is positive; it does not support the claim that the true gain exceeds 5 points.
+
+As a secondary analysis, with no role in the decision, the same contrasts are estimated in two subsets: the cases in which the first failing test shows no exception and only the output differs (180 cases, 34 tasks), and, among them, those with at least one primary target of type Condition, Calculation, Repetition, Lists and strings or Functions (76 cases, 32 tasks). In these cases the grader does not point to the problem, and the model has to infer it. The classification of each case is in 04_analise/estratos_casos.csv. If the gain of the chosen element appears only in the cases in which the grader already exposes the problem, the conclusion is restricted to the element helping the model use information that was already available.
 
 As a complementary analysis, with no role in the decision, interactions are estimated on the same cases: the gain of R in the presence of E, with S absent, minus the gain of R alone, and likewise for each pair. No regression model is fitted. The procedure is in 04_analise/comparar_tratamentos.py, with 4,000 replicates and a fixed seed, and was tested on the pilot messages.
 
@@ -130,6 +136,8 @@ The LLM-based rater is accepted, under a criterion fixed before generation for t
 Released publicly: the reconstructed grader, the block ablation, the instructions and prompts in both versions, the generation and analysis scripts and the generation cost. Student code is released without identification; a scan of the versions used found no e-mail, ID document, enrollment number or authorship comment.
 
 The main outcome is also reported by defect type and by visibility, to check whether feedback fails more on logic defects, with no clue from the interpreter, than on surface defects. Three alternative explanations have planned analyses: the weight of the case relative to the condition, variation between generations, and the cases in which the expected output contradicts the statement.
+
+The reach of the experiment is limited by how the cases were selected. Each case is the last failing version before the first passing one, from students who reached a passing version, and the target is the last obstacle of the trajectory, which may not be the central difficulty. In the test set, 225 of the 332 primary targets are of type Output, Input or Names and variables, and in 129 of the 309 cases the first failing test shows an exception. The reference identifies what was wrong in the program, not the student's knowledge.
 
 ## References
 
